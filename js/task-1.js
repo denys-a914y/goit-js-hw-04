@@ -4,7 +4,7 @@ function isEnoughCapacity(products, containerSize){
     total += amount;
 
   }
-return total <= ContainerSize
+return total <=  containerSize
 
 
 
