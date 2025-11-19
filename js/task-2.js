@@ -11,7 +11,7 @@ for(const day of days){
   totalCalories += day.calories;
 
 }
-return totalCalories / days.lenth;
+return totalCalories / days.length;
 }
 
 
